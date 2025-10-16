@@ -1,0 +1,575 @@
+*{
+    padding: 0%;
+    margin: 0%;
+    box-sizing: border-box;
+}
+
+body{
+    height: 800vh;
+    margin: 30px 100px 0px 100px;
+}
+.top{
+    width: 100%;
+    border: 2px solid black;
+    height: 100px;
+    display: flex;
+}
+
+.name{
+    border: 2px solid black;
+    width: 17%;
+    font-weight: bolder;
+    font-size: 65px;
+    align-content: center;
+}
+
+.name p{
+    margin-left: 20px;
+}
+
+.link{
+    border: 2px solid black;
+    width: 83%;
+    font-weight: bolder;
+    font-size: 20px;
+    align-content: center;
+}
+
+.link a{
+    margin-left: 10px;
+}
+
+.link button{
+    margin-left: 15px;
+}
+
+.trade{
+    width: 100%;
+    height: 400px;
+    border: 2px solid black;
+    display: flex;
+}
+
+.trade-text{
+    width: 50%;
+    border: 2px solid black;
+    border-top: none;
+    font-size: 18px;
+}
+
+.trade-text button {
+    margin-top: 15px;
+    width: 100px;
+    height: 30px;
+    font-size: 18px;
+}
+
+.trade-image{
+    width: 50%;
+    border: 2px solid black;
+
+}
+.trade-image img{
+    width: 100%;
+    height: 390px;
+}
+
+.our{
+    margin-top: 60px;
+    width: 100%;
+    height: 60px;
+    border: 2px solid black;
+    font-weight: bold;
+    font-size: 50px;
+    align-content: center;
+}
+
+.our p{
+    margin-left: 44%;
+}
+
+.features{
+    width: 100%;
+    height: 200px;
+    display: flex;
+}
+
+.wallets{
+    width: 100%;
+    height: 200px;
+    display: flex;
+    border: 2px solid black;
+    border-top: none;
+}
+
+.exchange{
+    width: 25% ;
+    height: 200px;
+    border: 2px solid black;
+    text-align: center;
+}
+
+.exchange img{
+    width: 50px;
+    height: 50px;
+}
+
+.exchange h2{
+    margin-top: 15px;
+}
+
+.exchange p{
+    font-size: 20px;
+    margin-top: 15px;
+    padding: 0px 8px 0px 8px;
+}
+
+.us{
+    width: 100%;
+    height: 150px;
+    border: 2px solid black;
+    display: flex;
+
+}
+
+.about{
+    width: 7%;
+    height: 150px;
+    border: 2px solid black;
+    border-top:none ;
+    border-left:none ;
+    border-bottom:none ;
+}
+
+.about h3{
+    text-align: center;
+    padding-top: 20px;
+}
+
+.para{
+    width: 93%;
+    font-size: 20px;
+    opacity: 0.5;
+}
+
+.traders{
+    width: 100%;
+    height: 850px;
+    display: flex;
+}
+
+.traders-image{
+    width: 25%;
+    height: 850px;
+    border: 2px solid black;
+    text-align: center;
+
+}
+.traders-image img{
+    width: 410px;
+    height: 600px;
+    margin-left: 7px;
+}
+
+.traders-image h3{
+    margin: 20px 0px 20px 0px;
+    font-size: 30px;
+}
+
+.traders-image h4{
+    margin: 10px 0px 10px 0px;
+    font-size: 25px;
+}
+
+.traders-image p{
+    margin: 10px 0px 10px 0px;
+    font-size: 25px;
+}
+
+.skill{
+    width: 100%;
+    height: 100px;
+    display: flex;
+    border: 2px solid black;
+
+}
+
+.market{
+    width: 34%;
+    height: 100px;
+    border: 2px solid black;
+    color: rgb(127, 0, 247);
+    font-weight: bold;
+    border-top:none  ;
+    border-right:none  ;
+
+}
+
+.market input[type="range"] {
+    accent-color: rgb(33, 120, 219);
+    margin: 20px 0px 0px 5px;
+}
+
+.market h3{
+    margin: 20px 0px 0px 5px;
+}
+
+.price{
+    width: 100%;
+    height: 200px;
+    /* border: 2px solid black; */
+    display: flex;
+    text-align: center;
+    align-content: center;
+}
+
+.price-text{
+    width: 34%;
+    height: 200px;
+    border: 2px solid black;
+}
+.price-text h1{
+    font-size: 50px;
+    margin-top: 40px;
+}
+
+.price-text p{
+    font-size: 30px;
+}
+
+.price1{
+    width: 100%;
+    height: 100px;
+    /* border: 2px solid black; */
+    display: flex;
+    text-align: center;
+    align-content: center;
+}
+
+.price-text1{
+    width: 34%;
+    height: 100px;
+    border: 2px solid black;
+    align-content: center;
+}
+.price-text1 span{
+    font-weight: bold;
+    font-size: 25px;
+}
+
+.wallers{
+    width: 100%;
+    height: 300px;
+    display: flex;
+}
+
+.wall{
+    width: 34%;
+    height: 300px;
+    border: 2px solid black;
+    text-align: center;
+    align-items: center;
+}
+
+.wall img{
+   width: 20px;
+   height: 20px;
+}
+ .wall button{
+    margin: 25px 0 0 10px;
+ }
+
+ .top-traders{
+    width: 100%;
+    height: 680px;
+    border: 2px solid black;
+    display: flex;
+    
+ }
+
+ .top-traders-text{
+    width: 34%;
+    height: 680px;
+    border: 2px solid black;
+    border-top: none;
+    border-left: none;
+
+ }
+
+.top-traders-1{
+    width: 100%;
+    height: 170px;
+    display:flex ;
+    border: 2px solid black;
+    border-right: none;
+    border-top: none;
+    border-left: none;
+
+}
+
+.top-traders-1 img {
+    width: 140px;
+    height: 140px;
+    margin-top: 10px;
+}
+
+.top-traders-1 h2 {
+    margin: 60px 8px 0 5px;
+}
+
+.top-traders-1 span {
+    margin: 20px 5px 0 35px;
+    font-size: 25px;
+    font-weight: bolder;
+    height: 30px;
+    line-height: 2.4;
+}
+
+.top-traders-1 p {
+    font-size: 29px;
+    font-weight: bolder;
+    opacity: 0.6;
+}
+
+.view{
+    width: 100%;
+    height: 800px;
+    border: 2px solid black;
+    margin: 60px 0px 0 0px;
+    background-color: rgba(128, 128, 128, 0.425);
+}
+
+.in{
+    width: 100%;
+    height: 170px;
+    align-items: center;
+    text-align: center;
+    margin-top: 10px;
+}
+
+.in h1{
+    font-size: 70px;
+}
+
+.in span{
+    font-size: 20px;
+    word-spacing: 2px;
+    line-height: 3;
+}
+
+.youtube img{
+    margin:  0px 0 0px 23%;
+    width: 50%;
+    height: 570px;
+}
+
+.articles{
+    width: 100%;
+    height: 720px;
+    border: 2px solid black;
+    /* display: flex; */
+}
+
+.articles-box{
+    width: 100%;
+    height: 720px;
+    /* border: 2px solid black; */
+    border-bottom: none;
+    border-left: none;
+    display: flex;
+
+
+
+}
+
+.articles-box-1{
+    width: 34%;
+    height: 720px;
+    border: 2px solid black;
+
+}
+
+.articles-box-box1{
+      margin: 10px 0 0 200px;
+      display: flex;    
+}
+
+
+.articles-box-box2 img{
+width: 550px;
+height: 450px;
+margin: 0px 0px 0px 5px;
+
+}
+
+.articles-box-box2 p{
+    font-size: 30px;
+    font-weight: bolder;
+    margin-left: 28%;
+}
+
+.articles-box-box2 span{
+    font-size: 23px;
+    margin-left: 28%;
+    line-height: 2;
+    word-spacing: 2px;
+    opacity: 0.6;
+    font-weight:600;
+}
+
+.articles-box-box2 h2{
+    font-size: 25px;
+    font-weight: bolder;
+    margin-left: 33%;
+    color: rgba(129, 19, 129, 0.712);
+}
+
+.clients{
+    width: 100%;
+    height: 150px;
+    border: 2px solid black;
+    display:flex;
+}
+
+.clients-text{
+    width: 20%;
+    height: 150px;
+    border: 2px solid black;
+}
+
+.clients-text img{
+    width: 100%;
+    height: 150px;
+}
+
+.Hold{
+    width: 100%;
+    height: 500px;
+    border: 2px solid black;
+    margin-top: 60px;
+    display: flex;
+}
+
+.hold-text{
+    width: 50%;
+    height: 500px;
+    border: 2px solid black;
+}
+
+.hold-text p{
+    font-size: 50px;
+    font-weight: bolder;
+    margin: 160px 0px 20px 130px;
+}
+
+.hold-text span{
+    font-size: 20px;
+    line-height: 1.2;
+    margin: 130px;
+}
+
+.hold-text1{
+    width: 50%;
+    height: 500px;
+    border: 2px solid black;
+}
+
+.hold-text1{
+    background-color: rgba(105, 104, 104, 0.26);
+}
+
+.hold-text1 h2{
+    margin-left: 100px;
+    font-size: 40px;
+    line-height: 2;
+    
+}
+
+.hold-text1 p{
+    margin-left: 100px;
+    font-size: 20px;
+    /* line-height: 1; */
+}
+
+.hold-text1 input{
+    margin-left: 100px;
+    font-size: 20px;
+    margin-top: 30px;
+}
+
+.hold-text1 textarea{
+    margin-left: 100px;
+    font-size: 20px;
+    margin-top: 20px;
+    width: 30%;
+    height: 130px;
+}
+
+.hold-text1 button{
+    margin-left: 100px;
+    font-size: 20px;
+    margin-top: 20px;
+}
+
+.map{
+    width: 100%;
+    height: 600px;
+    margin-top: 60px;
+    border: 2px solid black;
+
+}
+
+.map img{
+    width: 100%;
+    height: 600px;
+}
+
+.footer{
+    width: 100%;
+    height: 80px;
+    border: 2px solid black;
+    display: flex;
+}
+
+.footer-text{
+    width: 20%;
+    height: 80px;
+    border: 2px solid black;
+    font-size: 50px;
+    font-weight: bolder;
+    align-content: center;
+    text-align: center;
+}
+
+.footer-text{
+    font-size: 50px;
+    font-weight: bolder;
+    align-content: center;
+    text-align: center;
+}
+
+.footer-text1{
+    width: 30%;
+    height: 80px;
+    border: 2px solid black;
+    font-size: 20px;
+    align-content: center;
+}
+
+.footer-text1 span{
+    margin-left: 10%;
+}
+
+.footer-text2{
+    width: 50%;
+    height: 80px;
+    border: 2px solid black;
+}
+
+.footer-text2 img{
+    width: 40px;
+    height: 40px;
+    margin-left: -2px;
+    margin-top: 20px;
+
+}
